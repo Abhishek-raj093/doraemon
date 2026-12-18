@@ -2,7 +2,13 @@
 
 ![Doraemon landing page](./public/Hero.png)
 
-A responsive Doraemon-themed landing page built with React, Vite, and Tailwind CSS. The page includes a navigation bar, animated hero section, product preview, responsive controls, and an embedded YouTube video modal.
+## Summary
+
+Doraemon Landing Page is a responsive, single-page promotional website built with React 18, Vite, and Tailwind CSS. It presents a Doraemon-themed 3D viewing experience with a focused hero area, branded navigation, animated character artwork, merchandise information, and a clear call to play a featured video.
+
+The interface adapts across desktop and mobile layouts: desktop users receive the full navigation and search controls, while smaller screens use condensed spacing and hide secondary controls. AOS entrance animations provide motion for the navigation, promotional copy, artwork, and hero details. Selecting **Play on** opens a modal containing an embedded YouTube player, and the close control dismisses the overlay.
+
+The project also includes the supporting assets and utility classes needed for the design, with React Icons supplying interface symbols and a custom Tailwind theme providing the primary brand color. It is structured for local development, optimized production builds, previews, and ESLint-based source checks.
 
 ## Features
 
